@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Warung Kopi Pindra</title>
+  <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip">Lewati ke konten utama</a>
+  <header>
+    <nav>
+      <a href="#main-content">Beranda</a>
+      <a href="#katalog">Katalog</a>
+      <a href="#pesanan">Pesanan</a>
+    </nav>
+    <h1>Warung Kopi Pindra</h1>
+    <p class="motto">Seduh Hangat, Cerita Dekat.</p>
+    <p>Kopi, minuman, dan camilan dari UMKM kami.</p>
+  </header>
+
+  <main id="main-content">
+    <div id="katalog">
+      <div class="filter" role="group" aria-label="Saring menu">
+        <button data-filter="semua" aria-pressed="true">Semua</button>
+        <button data-filter="kopi" aria-pressed="false">Kopi</button>
+        <button data-filter="nonkopi" aria-pressed="false">Non-Kopi</button>
+        <button data-filter="snack" aria-pressed="false">Snack</button>
+      </div>
+      <section data-kategori="kopi">
+        <h2>Kopi</h2>
+        <div class="grid">
+          <article data-harga="8000">
+            <img src="img/Gambar/kopi-tubruk.jpg" alt="Kopi Tubruk">
+            <h3>Kopi Tubruk</h3>
+            <p>Hitam, pekat, klasik.</p>
+          </article>
+          <article data-harga="15000">
+            <img src="https://s.imgz.io/2026/12/23/kopi-susu7573692af128e132.jpg" onerror="this.onerror=null;this.src='img/Gambar/kopi-susu.jpg'" alt="Kopi Susu Aren">
+            <h3>Kopi Susu Aren</h3>
+            <p>Manis gurih gula aren.</p>
+          </article>
+          <article data-harga="14000">
+            <img src="https://cdnstatic.tencentcs.com/edgeone/pages/assets/1798002884481-rBTr.png" onerror="this.onerror=null;this.src='img/Gambar/americano.jpg'" alt="Americano">
+            <h3>Americano</h3>
+            <p>Espresso dengan air panas.</p>
+          </article>
+          <article data-harga="18000">
+            <img src="https://cdnstatic.tencentcs.com/edgeone/pages/assets/1798003009364-ABZ6.png" onerror="this.onerror=null;this.src='img/Gambar/cappuccino.jpg'" alt="Cappuccino">
+            <h3>Cappuccino</h3>
+            <p>Espresso, susu, busa lembut.</p>
+          </article>
+        </div>
+      </section>
+      <section data-kategori="nonkopi">
+        <h2>Non-Kopi</h2>
+        <div class="grid">
+          <article data-harga="6000">
+            <img src="https://s.imgz.io/2026/12/23/es-teh3c60edd478123c10.jpg" onerror="this.onerror=null;this.src='img/Gambar/es-teh.jpg'" alt="Es Teh Manis">
+            <h3>Es Teh Manis</h3>
+            <p>Segar untuk siang hari.</p>
+          </article>
+          <article data-harga="15000">
+            <img src="https://cdnstatic.tencentcs.com/edgeone/pages/assets/1798003127882-jFYA.png" onerror="this.onerror=null;this.src='img/Gambar/cokelat.jpg'" alt="Cokelat">
+            <h3>Cokelat</h3>
+            <p>Panas atau dingin.</p>
+          </article>
+          <article data-harga="16000">
+            <img src="https://s.imgz.io/2026/12/23/matcha5c9491267acb0aee.jpg" onerror="this.onerror=null;this.src='img/Gambar/matcha.jpg'" alt="Matcha Latte">
+            <h3>Matcha Latte</h3>
+            <p>Teh hijau dan susu.</p>
+          </article>
+          <article data-harga="10000">
+            <img src="https://s.imgz.io/2026/12/23/wedang-jahed174cee670aae984.jpg" onerror="this.onerror=null;this.src='img/Gambar/wedang-jahe.jpg'" alt="Wedang Jahe">
+            <h3>Wedang Jahe</h3>
+            <p>Jahe hangat beraroma.</p>
+          </article>
+        </div>
+      </section>
+      <section data-kategori="snack">
+        <h2>Snack</h2>
+        <div class="grid">
+          <article data-harga="12000">
+            <img src="https://s.imgz.io/2026/12/23/pisang-goreng0e80bb21290fcf09.jpg" onerror="this.onerror=null;this.src='img/Gambar/pisang%20goreng.jpg'" alt="Pisang Goreng">
+            <h3>Pisang Goreng</h3>
+            <p>Renyah di luar, lembut di dalam.</p>
+          </article>
+          <article data-harga="13000">
+            <img src="https://s.imgz.io/2026/12/23/roti-bakar73c14189f8adbcf0.jpg" onerror="this.onerror=null;this.src='img/Gambar/roti-bakar.jpg'" alt="Roti Bakar">
+            <h3>Roti Bakar</h3>
+            <p>Isi cokelat atau keju.</p>
+          </article>
+          <article data-harga="10000">
+            <img src="https://s.imgz.io/2026/12/23/singkong6273eb1ad0b413b0.jpg" onerror="this.onerror=null;this.src='img/Gambar/singkong.jpg'" alt="Singkong Keju">
+            <h3>Singkong Keju</h3>
+            <p>Empuk bertabur keju.</p>
+          </article>
+          <article data-harga="12000">
+            <img src="https://s.imgz.io/2026/12/23/kentangc8c4449ed0cf4f78.jpg" onerror="this.onerror=null;this.src='img/Gambar/kentang.jpg'" alt="Kentang Goreng">
+            <h3>Kentang Goreng</h3>
+            <p>Gurih dan garing.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <aside id="pesanan" aria-live="polite">
+      <h2>Pesanan Anda</h2>
+      <ul id="daftar"></ul>
+      <p>Total: <strong id="total">Rp0</strong></p>
+      <button id="kosongkan">Kosongkan pesanan</button>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Pindra Gunawan</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
